@@ -3,7 +3,7 @@
  "package": "nilearn",
  "version": "1.0.0",
  "title": "مكتبة nilearn للغة APL",
- "description": "مكتبة nilearn للغة APL. كلمات عربية للغة APL تلف حزمة nilearn.",
+ "description": "تعلّم إحصائي لصور الدماغ بأسماء عربية: الأطالس والمخططات والاتصال.",
  "entry": "nilearn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
